@@ -122,7 +122,7 @@ window.SITE = {
       details:
         "Designed the template, wrote the first issues and set up the audience segment and automation so each issue reaches the right list.",
       tools: ["ActiveCampaign", "Canva"],
-      image: "",
+      image: "assets/LinkedIn Newsletter Social Graphics.png",
       link: ""
     },
     {
@@ -133,7 +133,7 @@ window.SITE = {
       details:
         "Pulled the strongest moments from recorded sessions, reframed them to 9:16, added captions and titles, and exported versions for Reels, TikTok and YouTube Shorts.",
       tools: ["CapCut", "OpusClip", "Clipchamp"],
-      image: "",
+      image: "assets/Title (1).png",
       link: ""
     },
     {
