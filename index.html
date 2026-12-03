@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!--PREVIEW-HEAD-START-->
+<title>Ginger Mesias Portfolio</title>
+<meta name="description" content="Ginger Mesias: digital marketing virtual assistant and Computer Engineering graduate. Websites, funnels, short-form video, email marketing, code, CAD, logic circuits and PCB design.">
+<meta name="theme-color" content="#07050D">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<!--PREVIEW-HEAD-END-->
+</head>
+<body>
+<!--PREVIEW-BODY-START-->
+<div class="bg-fx" aria-hidden="true">
+  <span class="ribbon"></span>
+  <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span><span class="blob b4"></span>
+  <span class="grid"></span>
+  <div class="floaters">
+    <span class="fl fl-wave" data-depth="-0.05"><img src="assets/shapes/wave.webp" alt="" decoding="async"></span>
+    <span class="fl fl-ribbon" data-depth="0.12"><img src="assets/shapes/ribbon.webp" alt="" decoding="async"></span>
+    <span class="fl fl-dot" data-depth="-0.18"><img src="assets/shapes/blob.webp" alt="" decoding="async"></span>
+    <span class="fl fl-twist" data-depth="0.2"><img src="assets/shapes/twist.webp" alt="" decoding="async"></span>
+    <span class="fl fl-blob" data-depth="0.08"><img src="assets/shapes/blob.webp" alt="" decoding="async"></span>
+  </div>
+  <span class="grain"></span>
+</div>
+<a class="skip" href="#work">Skip to work</a>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <nav class="nav-inner" aria-label="Main">
+      <a class="brand" href="#top" aria-label="Back to top">
+        <span class="brand-mark" data-bind="initials"></span>
+        <span class="brand-name" data-bind="name"></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#work">Work</a></li>
+        <li><a href="#videos">Videos</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+      </ul>
+      <a class="nav-resume" data-resume href="#" target="_blank" rel="noopener" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>Resume</a>
+      <a class="btn btn-flame btn-sm magnetic nav-cta" href="#contact">Let's talk <span class="arr" aria-hidden="true">&rarr;</span></a>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu"><span></span><span></span></button>
+    </nav>
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <a href="#work">Work</a><a href="#videos">Videos</a><a href="#experience">Experience</a><a href="#services">Services</a><a href="#testimonials">Testimonials</a><a href="#contact">Contact</a><a data-resume href="#" target="_blank" rel="noopener" hidden>View my resume &nearr;</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="hero-card" id="heroCard">
+        <div class="hero-noise" aria-hidden="true"></div>
+        <div class="hero-spot" aria-hidden="true"></div>
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="status"><span class="pulse" aria-hidden="true"></span><span data-bind="availability"></span></p>
+            <p class="hello">Hey, I'm <span data-bind="name"></span></p>
+            <h1 class="hero-title" id="heroTitle"></h1>
+            <p class="hero-lede" data-bind="intro"></p>
+            <div class="hero-actions">
+              <a class="btn btn-ink magnetic" href="#work">See my work <span class="arr" aria-hidden="true">&darr;</span></a>
+              <a class="btn btn-glass magnetic" href="#contact">Work with me</a>
+              <a class="btn btn-glass magnetic" data-resume href="#" target="_blank" rel="noopener" hidden><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>View resume</a>
+            </div>
+            <ul class="hero-socials" id="heroSocials" aria-label="Find me online"></ul>
+          </div>
+          <figure class="hero-portrait" id="heroPortrait">
+            <figcaption class="hero-quote" data-bind="quote"></figcaption>
+          </figure>
+        </div>
+        <dl class="hero-stats" id="heroStats"></dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOOLS MARQUEE -->
+  <section class="tools" id="tools" aria-labelledby="toolsTitle">
+    <div class="wrap tools-head">
+      <h2 class="eyebrow" id="toolsTitle">Tools I work with</h2>
+      <p class="tools-hint">Hover to pause</p>
+    </div>
+    <div class="marquee" data-dir="right">
+      <div class="track" id="toolTrack"></div>
+    </div>
+    <div class="marquee ticker" data-dir="left" aria-hidden="true">
+      <div class="track" id="discTrack"></div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section" id="services">
+    <div class="wrap">
+      <div class="sec-head split reveal">
+        <div>
+          <p class="eyebrow">Services</p>
+          <h2>What I can help you with</h2>
+        </div>
+        <p class="sec-lede">From the page people land on to the board inside the device, I handle the design, the build and the details that make it work.</p>
+      </div>
+      <div class="services" id="servicesGrid"></div>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section class="section work" id="work">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Selected work</p>
+        <h2>Projects across screens and circuits</h2>
+      </div>
+      <div class="filters reveal" id="filters" role="toolbar" aria-label="Filter projects"></div>
+      <div class="grid" id="projectGrid"></div>
+      <p class="empty" id="emptyState" hidden>No projects in this category yet.</p>
+    </div>
+  </section>
+
+  <!-- SHORT-FORM VIDEOS -->
+  <section class="section videos" id="videos">
+    <div class="wrap">
+      <div class="sec-head split reveal">
+        <div>
+          <p class="eyebrow">Short-form video</p>
+          <h2>Clips made for the scroll</h2>
+        </div>
+        <p class="sec-lede">Vertical edits for TikTok, Reels and YouTube Shorts. Videos play silently as you scroll; tap the speaker for sound.</p>
+      </div>
+      <div class="phones" id="phones"></div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="section exp" id="experience">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Experience</p>
+        <h2 id="expTitle">Years behind the screen</h2>
+      </div>
+      <div class="exp-grid">
+        <ol class="timeline" id="timeline"></ol>
+        <aside class="exp-side reveal">
+          <div class="edu" id="edu"></div>
+          <div class="skills-box">
+            <p class="mono-label">Skills</p>
+            <ul class="skill-list" id="skills"></ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section testimonials" id="testimonials">
+    <div class="wrap">
+      <div class="sec-head split reveal">
+        <div>
+          <p class="eyebrow">Testimonials</p>
+          <h2>What clients say</h2>
+        </div>
+        <div class="t-controls">
+          <button class="round-btn" id="tPrev" aria-label="Previous testimonial">&larr;</button>
+          <button class="round-btn" id="tNext" aria-label="Next testimonial">&rarr;</button>
+        </div>
+      </div>
+      <div class="t-scroller" id="tScroller" tabindex="0" aria-label="Client testimonials"></div>
+      <div class="t-bar" aria-hidden="true"><span id="tBar"></span></div>
+    </div>
+  </section>
+
+  <!-- CTA BAND -->
+  <section class="cta">
+    <div class="wrap">
+      <div class="cta-card reveal">
+        <div class="cta-grid">
+          <div class="cta-copy">
+            <p class="eyebrow light">Start a project</p>
+            <h2 class="cta-title">Have something in mind? <br><span class="grad">Let's build it.</span></h2>
+            <p class="cta-lede">Websites, funnels, short-form video, email campaigns or an engineering build. Tell me what you need and I'll reply by email.</p>
+            <div class="cta-actions">
+              <a class="btn btn-light btn-lg magnetic" href="#contact">Tell me about it <span class="arr" aria-hidden="true">&rarr;</span></a>
+              <a class="btn btn-glass btn-lg magnetic" data-resume href="#" target="_blank" rel="noopener" hidden><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>View resume</a>
+            </div>
+            <ul class="cta-tags" id="ctaTags"></ul>
+          </div>
+          <div class="cta-visual" id="ctaVisual" aria-hidden="true">
+            <span class="ring r2"></span>
+            <span class="ring r1"></span>
+            <div class="orb"><span class="o1"></span><span class="o2"></span><span class="o3"></span><span class="shine"></span></div>
+          </div>
+        </div>
+        <div class="marquee cta-marquee" data-dir="left" aria-hidden="true">
+          <div class="track" id="ctaTrack"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- CONTACT / FOOTER -->
+<footer class="footer" id="contact">
+  <div class="wrap">
+    <div class="contact">
+      <div class="contact-copy reveal">
+        <p class="eyebrow">Contact</p>
+        <h2 class="contact-title">Let's work together.</h2>
+        <p class="sec-lede">Drop your details and the reason you're reaching out, and I'll reply by email.</p>
+        <p class="mono-label" data-bind="location"></p>
+        <div class="contact-email" id="contactEmail" hidden>
+          <span class="mono-label">Email</span>
+          <div class="email-row"><span class="email-text" id="emailText"></span><button class="copy-btn" id="copyEmail" type="button">Copy</button></div>
+        </div>
+        <div class="contact-actions">
+          <a class="btn btn-flame magnetic" data-resume href="#" target="_blank" rel="noopener" hidden><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>View my resume</a>
+        </div>
+        <ul class="socials" id="socials" aria-label="Find me online"></ul>
+      </div>
+
+      <form class="form reveal" id="contactForm" novalidate>
+        <div class="field">
+          <label for="cf-name">Name</label>
+          <input id="cf-name" name="name" type="text" autocomplete="name" required maxlength="120" placeholder="Jane Smith">
+        </div>
+        <div class="field">
+          <label for="cf-email">Email</label>
+          <input id="cf-email" name="email" type="email" autocomplete="email" required maxlength="200" placeholder="jane@company.com">
+        </div>
+        <fieldset class="field">
+          <legend>What's it about? <span class="opt">optional</span></legend>
+          <div class="chips" id="topicChips"></div>
+        </fieldset>
+        <div class="field">
+          <label for="cf-reason">Reason for reaching out</label>
+          <textarea id="cf-reason" name="reason" rows="4" required maxlength="2000" placeholder="A few lines about your project, timeline or question."></textarea>
+        </div>
+        <div class="hp" aria-hidden="true">
+          <label for="cf-company">Company</label>
+          <input id="cf-company" name="company" type="text" tabindex="-1" autocomplete="off">
+        </div>
+        <button class="btn btn-flame btn-block magnetic" id="cfSubmit" type="submit">
+          <span class="btn-label">Send message</span><span class="spinner" aria-hidden="true"></span>
+        </button>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+
+    <div class="foot-bar">
+      <p>&copy; <span id="year"></span> <span data-bind="name"></span>. All rights reserved.</p>
+      <a href="#top" class="to-top">Back to top &uarr;</a>
+    </div>
+  </div>
+</footer>
+
+<dialog class="modal" id="projectModal" aria-labelledby="modalTitle">
+  <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+  <div class="modal-art" id="modalArt"></div>
+  <div class="modal-body">
+    <p class="mono-label" id="modalMeta"></p>
+    <h3 id="modalTitle"></h3>
+    <p id="modalDetails"></p>
+    <ul class="tags" id="modalTools"></ul>
+    <a class="btn btn-flame" id="modalLink" href="#" target="_blank" rel="noopener" hidden>View project <span class="arr" aria-hidden="true">&nearr;</span></a>
+  </div>
+</dialog>
+
+<script src="content.js"></script>
+<script src="script.js"></script>
+<!--PREVIEW-BODY-END-->
+</body>
+</html>
