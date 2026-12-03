@@ -111,7 +111,7 @@ window.SITE = {
       details:
         "Planned the pages around the questions customers ask before they book, wrote the copy, designed the graphics in Canva and built the site in GoHighLevel with Calendly booking.",
       tools: ["GoHighLevel", "Canva", "Calendly"],
-      image: "assets/Screenshot 2026-12-04 002003.png",
+      image: "assets/Screenshot 2026-12-04 002311.png",
       link: ""
     },
     {
