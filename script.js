@@ -502,6 +502,7 @@
 
   form.addEventListener("submit", async (e) => {
     e.preventDefault();
+    if (form.classList.contains("sending")) return;
     const nameEl = $("#cf-name"), emailEl = $("#cf-email"), reasonEl = $("#cf-reason");
     const valid = [nameEl, emailEl, reasonEl].map(fieldOK);
     if (valid.includes(false)) {
@@ -518,23 +519,28 @@
       company: $("#cf-company").value,
       elapsed: Date.now() - loadedAt
     };
+    if (payload.company.trim() || payload.elapsed < 1000) {
+      setStatus("Please check your details and try again.", "err");
+      return;
+    }
     form.classList.add("sending");
     $("#cfSubmit").disabled = true;
     setStatus("Sending…");
     try {
-      const res = await fetch("/api/contact", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(payload) });
-      const data = await res.json().catch(() => ({}));
-      if (res.ok && data.ok) {
-        form.reset();
-        form.classList.add("sent");
-        setStatus(`Thanks, ${payload.name.split(" ")[0]}. Your message is in. I'll reply to ${payload.email}.`, "ok");
-      } else if (res.status === 404 || res.status === 405) {
-        setStatus("This preview can't send messages. Once the site is live on Vercel, submissions go straight to your inbox.", "err");
-      } else {
-        setStatus(data.error || "Your message didn't send. Try again in a minute.", "err");
-      }
-    } catch {
-      setStatus("This preview can't send messages. Once the site is live on Vercel, submissions go straight to your inbox.", "err");
+      if (!window.emailjs) throw new Error("EmailJS library did not load.");
+      await window.emailjs.send("YOUR_SERVICE_ID", "YOUR_TEMPLATE_ID", {
+        name: payload.name,
+        email: payload.email,
+        topic: payload.topic || "Not specified",
+        message: payload.reason,
+        reason: payload.reason
+      }, { publicKey: "YOUR_PUBLIC_KEY", limitRate: { throttle: 10000 } });
+      form.reset();
+      form.classList.add("sent");
+      setStatus(`Thanks, ${payload.name.split(" ")[0]}. Your message is in. I'll reply to ${payload.email}.`, "ok");
+    } catch (error) {
+      console.error("EmailJS send failed:", error.status || "", error.text || error.message);
+      setStatus("Your message didn't send. Please try again in a minute.", "err");
     } finally {
       form.classList.remove("sending");
       $("#cfSubmit").disabled = false;
