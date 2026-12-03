@@ -314,7 +314,7 @@ window.SITE = {
         "Ginger keeps our social channels active and on brand every week. She's reliable, quick to learn new tools, and always follows through.",
       name: "Abraham Kevin Spann",
       role: "Founder, KSMVP",
-      photo: ""
+      photo: "assets/2.png"
     },
     {
       sample: true,
@@ -322,7 +322,7 @@ window.SITE = {
         "Ginger is organized and dependable. When something needs to get done, she takes ownership and keeps the team updated along the way.",
       name: "Tanya S. Crawford",
       role: "Chief Operations Officer, KSMVP",
-      photo: ""
+      photo: "assets/4.png"
     },
     {
       sample: true,
@@ -330,15 +330,15 @@ window.SITE = {
         "Working with Ginger is easy. She communicates clearly, takes feedback well, and her video edits and graphics are always ready on time.",
       name: "Jonathan Kim Sarong",
       role: "VA Director, KSMVP",
-      photo: ""
+      photo: "assets/3.png"
     },
     {
       sample: true,
       quote:
         "Ginger listened to what I needed and turned it into content that felt like me. She made the whole process simple.",
       name: "Chinonyelum Oduye",
-      role: "",
-      photo: ""
+      role: "Make That Move Enterprise Founder",
+      photo: "assets/5.png"
     }
   ],
 
