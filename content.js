@@ -166,7 +166,7 @@ window.SITE = {
       details:
         "Wrote Python scripts that merge exports, fix formatting and flag missing values, so a manual weekly task runs in seconds.",
       tools: ["Python", "PyCharm", "Trae"],
-      image: "",
+      image: "assets/Prog code 1st day.png",
       link: ""
     },
     {
