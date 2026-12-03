@@ -104,7 +104,6 @@ window.SITE = {
      link:     optional live link or file (leave "" to hide the button)  */
   projects: [
     {
-      sample: true,
       category: "websites",
       title: "Service business website",
       year: "2025",
@@ -116,7 +115,6 @@ window.SITE = {
       link: ""
     },
     {
-      sample: true,
       category: "newsletters",
       title: "Email newsletter template",
       year: "2025",
@@ -128,7 +126,6 @@ window.SITE = {
       link: ""
     },
     {
-      sample: true,
       category: "videos",
       title: "Short-form video series",
       year: "2026",
@@ -140,7 +137,6 @@ window.SITE = {
       link: ""
     },
     {
-      sample: true,
       category: "funnels",
       title: "Lead magnet funnel",
       year: "2025",
@@ -152,7 +148,6 @@ window.SITE = {
       link: ""
     },
     {
-      sample: true,
       category: "interviews",
       title: "Client interview series",
       year: "2026",
@@ -164,7 +159,6 @@ window.SITE = {
       link: ""
     },
     {
-      sample: true,
       category: "code",
       title: "Python automation scripts",
       year: "2026",
@@ -176,7 +170,6 @@ window.SITE = {
       link: ""
     },
     {
-      sample: true,
       category: "hardware",
       title: "Microcontroller project",
       year: "2024",
@@ -188,7 +181,6 @@ window.SITE = {
       link: ""
     },
     {
-      sample: true,
       category: "cad",
       title: "Technical drawing set",
       year: "2024",
@@ -200,7 +192,6 @@ window.SITE = {
       link: ""
     },
     {
-      sample: true,
       category: "logic",
       title: "4-bit adder",
       year: "2024",
@@ -212,7 +203,6 @@ window.SITE = {
       link: ""
     },
     {
-      sample: true,
       category: "pcb",
       title: "Circuit board layout",
       year: "2024",
