@@ -199,7 +199,7 @@ window.SITE = {
       details:
         "Designed a full adder from AND, OR and XOR gates, chained four of them, and verified every input combination in simulation.",
       tools: ["CircuitLab", "EveryCircuit"],
-      image: "assets/[ INTERN FULL NAME ].png",
+      image: "assets/Title.png",
       link: ""
     },
     {
