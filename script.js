@@ -528,13 +528,13 @@
     setStatus("Sending…");
     try {
       if (!window.emailjs) throw new Error("EmailJS library did not load.");
-      await window.emailjs.send("YOUR_SERVICE_ID", "YOUR_TEMPLATE_ID", {
+      await window.emailjs.send("service_ig3uslm", "template_biemkzl", {
         name: payload.name,
         email: payload.email,
         topic: payload.topic || "Not specified",
         message: payload.reason,
         reason: payload.reason
-      }, { publicKey: "YOUR_PUBLIC_KEY", limitRate: { throttle: 10000 } });
+      }, { publicKey: "bsisS3PHDPtm-7Whi", limitRate: { throttle: 10000 } });
       form.reset();
       form.classList.add("sent");
       setStatus(`Thanks, ${payload.name.split(" ")[0]}. Your message is in. I'll reply to ${payload.email}.`, "ok");
