@@ -188,7 +188,7 @@ window.SITE = {
       details:
         "Drafted the plans in AutoCAD with full dimensions, then modelled the part in 3D to check fit and proportions.",
       tools: ["AutoCAD", "Tinkercad"],
-      image: "",
+      image: "assets/FINALS_EXAM_GingerVMesias.png",
       link: ""
     },
     {
