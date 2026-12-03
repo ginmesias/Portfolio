@@ -231,10 +231,10 @@ window.SITE = {
      poster: optional cover image shown before the video loads, e.g. "assets/videos/clip-1.jpg"
      Add or remove { ... } blocks to change how many phones show. */
   videos: [
-    { title: "Video title 1", platform: "TikTok", src: "assets/videos/hf_20261130_150921_e84d689e-6a26-42b3-961a-a3d2ded26845.mp4", youtube: "", poster: "" },
-    { title: "Video title 2", platform: "Instagram Reels", src: "assets/videos/Kai - Kevin AI Avatar.mp4", youtube: "", poster: "" },
-    { title: "Video title 3", platform: "YouTube Shorts", src: "assets/videos/hf_20261124_204509_ae9f5139-9d21-4515-95eb-36ba23bc20e3.mp4", youtube: "", poster: "" },
-    { title: "Video title 4", platform: "Facebook Reels", src: "assets/videos/Lino - Insurance Avatar.mp4", youtube: "", poster: "" }
+    { title: "AI Avatar Intro", platform: "TikTok", src: "assets/videos/hf_20261130_150921_e84d689e-6a26-42b3-961a-a3d2ded26845.mp4", youtube: "", poster: "" },
+    { title: "Avatar Creation", platform: "Instagram Reels", src: "assets/videos/Kai - Kevin AI Avatar.mp4", youtube: "", poster: "" },
+    { title: "Summit Promotion", platform: "YouTube Shorts", src: "assets/videos/hf_20261124_204509_ae9f5139-9d21-4515-95eb-36ba23bc20e3.mp4", youtube: "", poster: "" },
+    { title: "Agency Reels", platform: "Facebook Reels", src: "assets/videos/Lino - Insurance Avatar.mp4", youtube: "", poster: "" }
   ],
 
   /* ---------- EXPERIENCE (newest first) ---------- */
