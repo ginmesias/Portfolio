@@ -144,7 +144,7 @@ window.SITE = {
       details:
         "Mapped the funnel from first click to booked call, built each page, connected the form to the CRM and payments, and wrote the follow-up emails.",
       tools: ["ClickFunnels", "GoHighLevel", "Stripe"],
-      image: "",
+      image: "assets/Screenshot 2026-12-04 003132.png",
       link: ""
     },
     {
@@ -177,7 +177,7 @@ window.SITE = {
       details:
         "Designed and tested the circuit in a simulator, wrote the program, and documented the wiring and parts list.",
       tools: ["Tinkercad", "Visual Studio"],
-      image: "",
+      image: "assets/1.jpg",
       link: ""
     },
     {
