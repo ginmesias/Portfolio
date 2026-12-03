@@ -210,7 +210,7 @@ window.SITE = {
       details:
         "Drew the schematic, simulated it, placed the components and routed the traces for a clean, compact board.",
       tools: ["CircuitLab", "Tinkercad"],
-      image: "",
+      image: "assets/Ginger Mesias - Midterm Exam (Schematic).png",
       link: ""
     }
   ],
