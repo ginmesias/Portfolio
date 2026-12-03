@@ -309,7 +309,6 @@ window.SITE = {
   testimonials: [
     // DRAFTS: send each person their quote to approve or edit, then delete the "sample: true" line.
     {
-      sample: true,
       quote:
         "Ginger keeps our social channels active and on brand every week. She's reliable, quick to learn new tools, and always follows through.",
       name: "Abraham Kevin Spann",
@@ -317,7 +316,6 @@ window.SITE = {
       photo: "assets/2.png"
     },
     {
-      sample: true,
       quote:
         "Ginger is organized and dependable. When something needs to get done, she takes ownership and keeps the team updated along the way.",
       name: "Tanya S. Crawford",
@@ -325,7 +323,6 @@ window.SITE = {
       photo: "assets/4.png"
     },
     {
-      sample: true,
       quote:
         "Working with Ginger is easy. She communicates clearly, takes feedback well, and her video edits and graphics are always ready on time.",
       name: "Jonathan Kim Sarong",
@@ -333,7 +330,6 @@ window.SITE = {
       photo: "assets/3.png"
     },
     {
-      sample: true,
       quote:
         "Ginger listened to what I needed and turned it into content that felt like me. She made the whole process simple.",
       name: "Chinonyelum Oduye",
